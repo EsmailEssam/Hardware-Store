@@ -1,0 +1,500 @@
+{
+  "products": [
+    {
+      "id": "cpu_ryzen_5_7600",
+      "type": "CPU",
+      "brand": "AMD",
+      "name": "Ryzen 5 7600",
+      "price": 219.99,
+      "images": ["/images/cpu/ryzen5-7600.png"],
+      "description": "6-core, 12-thread processor with 3.8 GHz base clock",
+      "attrs": {
+        "cpuSocket": "AM5",
+        "tdpW": 65,
+        "hasIGPU": true,
+        "cores": 6,
+        "threads": 12,
+        "baseClock": 3.8,
+        "boostClock": 5.1
+      }
+    },
+    {
+      "id": "cpu_ryzen_7_7700x",
+      "type": "CPU",
+      "brand": "AMD",
+      "name": "Ryzen 7 7700X",
+      "price": 349.99,
+      "images": ["/images/cpu/ryzen7-7700x.png"],
+      "description": "8-core, 16-thread processor with 4.5 GHz base clock",
+      "attrs": {
+        "cpuSocket": "AM5",
+        "tdpW": 105,
+        "hasIGPU": true,
+        "cores": 8,
+        "threads": 16,
+        "baseClock": 4.5,
+        "boostClock": 5.4
+      }
+    },
+    {
+      "id": "cpu_core_i5_13600k",
+      "type": "CPU",
+      "brand": "Intel",
+      "name": "Core i5-13600K",
+      "price": 319.99,
+      "images": ["/images/cpu/i5-13600k.png"],
+      "description": "14-core (6P+8E), 20-thread processor",
+      "attrs": {
+        "cpuSocket": "LGA1700",
+        "tdpW": 125,
+        "hasIGPU": true,
+        "cores": 14,
+        "threads": 20,
+        "baseClock": 3.5,
+        "boostClock": 5.1
+      }
+    },
+    {
+      "id": "cpu_core_i7_13700k",
+      "type": "CPU",
+      "brand": "Intel",
+      "name": "Core i7-13700K",
+      "price": 419.99,
+      "images": ["/images/cpu/i7-13700k.png"],
+      "description": "16-core (8P+8E), 24-thread processor",
+      "attrs": {
+        "cpuSocket": "LGA1700",
+        "tdpW": 125,
+        "hasIGPU": true,
+        "cores": 16,
+        "threads": 24,
+        "baseClock": 3.4,
+        "boostClock": 5.4
+      }
+    },
+    {
+      "id": "mb_b650_tuf",
+      "type": "Motherboard",
+      "brand": "ASUS",
+      "name": "TUF Gaming B650-PLUS",
+      "price": 199.99,
+      "images": ["/images/mb/b650-tuf.png"],
+      "description": "ATX motherboard with PCIe 5.0 support",
+      "attrs": {
+        "cpuSocket": "AM5",
+        "ramType": "DDR5",
+        "ramSlots": 4,
+        "maxRamGB": 128,
+        "formFactor": "ATX",
+        "pcieSlots": [
+          {"type": "x16", "gen": 5, "count": 1},
+          {"type": "x16", "gen": 4, "count": 1},
+          {"type": "x1", "gen": 3, "count": 2}
+        ],
+        "m2Slots": 3,
+        "sataPorts": 4
+      }
+    },
+    {
+      "id": "mb_x670e_aorus",
+      "type": "Motherboard",
+      "brand": "Gigabyte",
+      "name": "X670E AORUS Master",
+      "price": 499.99,
+      "images": ["/images/mb/x670e-aorus.png"],
+      "description": "High-end ATX motherboard with PCIe 5.0",
+      "attrs": {
+        "cpuSocket": "AM5",
+        "ramType": "DDR5",
+        "ramSlots": 4,
+        "maxRamGB": 128,
+        "formFactor": "ATX",
+        "pcieSlots": [
+          {"type": "x16", "gen": 5, "count": 2},
+          {"type": "x16", "gen": 4, "count": 1},
+          {"type": "x1", "gen": 3, "count": 1}
+        ],
+        "m2Slots": 4,
+        "sataPorts": 6
+      }
+    },
+    {
+      "id": "mb_z790_tomahawk",
+      "type": "Motherboard",
+      "brand": "MSI",
+      "name": "MAG Z790 Tomahawk",
+      "price": 289.99,
+      "images": ["/images/mb/z790-tomahawk.png"],
+      "description": "ATX motherboard for Intel 12th/13th Gen",
+      "attrs": {
+        "cpuSocket": "LGA1700",
+        "ramType": "DDR5",
+        "ramSlots": 4,
+        "maxRamGB": 128,
+        "formFactor": "ATX",
+        "pcieSlots": [
+          {"type": "x16", "gen": 5, "count": 1},
+          {"type": "x16", "gen": 4, "count": 2},
+          {"type": "x1", "gen": 3, "count": 2}
+        ],
+        "m2Slots": 4,
+        "sataPorts": 6
+      }
+    },
+    {
+      "id": "mb_b760m_mortar",
+      "type": "Motherboard",
+      "brand": "MSI",
+      "name": "MAG B760M Mortar",
+      "price": 169.99,
+      "images": ["/images/mb/b760m-mortar.png"],
+      "description": "Micro-ATX motherboard for Intel 12th/13th Gen",
+      "attrs": {
+        "cpuSocket": "LGA1700",
+        "ramType": "DDR5",
+        "ramSlots": 4,
+        "maxRamGB": 128,
+        "formFactor": "mATX",
+        "pcieSlots": [
+          {"type": "x16", "gen": 4, "count": 2},
+          {"type": "x1", "gen": 3, "count": 1}
+        ],
+        "m2Slots": 2,
+        "sataPorts": 4
+      }
+    },
+    {
+      "id": "gpu_rtx_4070",
+      "type": "GPU",
+      "brand": "NVIDIA",
+      "name": "GeForce RTX 4070",
+      "price": 599.99,
+      "images": ["/images/gpu/rtx-4070.png"],
+      "description": "12GB GDDR6X, DLSS 3, Ray Tracing",
+      "attrs": {
+        "lengthMm": 244,
+        "slotWidth": 2,
+        "tdpW": 200,
+        "vramGB": 12,
+        "vramType": "GDDR6X",
+        "pcieConnectors": ["8-pin"],
+        "displayPorts": 3,
+        "hdmiPorts": 1
+      }
+    },
+    {
+      "id": "gpu_rtx_4080",
+      "type": "GPU",
+      "brand": "NVIDIA",
+      "name": "GeForce RTX 4080",
+      "price": 1199.99,
+      "images": ["/images/gpu/rtx-4080.png"],
+      "description": "16GB GDDR6X, DLSS 3, Ray Tracing",
+      "attrs": {
+        "lengthMm": 304,
+        "slotWidth": 3,
+        "tdpW": 320,
+        "vramGB": 16,
+        "vramType": "GDDR6X",
+        "pcieConnectors": ["16-pin"],
+        "displayPorts": 3,
+        "hdmiPorts": 1
+      }
+    },
+    {
+      "id": "gpu_rx_7900xt",
+      "type": "GPU",
+      "brand": "AMD",
+      "name": "Radeon RX 7900 XT",
+      "price": 899.99,
+      "images": ["/images/gpu/rx-7900xt.png"],
+      "description": "20GB GDDR6, FSR 3, Ray Tracing",
+      "attrs": {
+        "lengthMm": 276,
+        "slotWidth": 2.5,
+        "tdpW": 315,
+        "vramGB": 20,
+        "vramType": "GDDR6",
+        "pcieConnectors": ["8-pin", "8-pin"],
+        "displayPorts": 3,
+        "hdmiPorts": 1
+      }
+    },
+    {
+      "id": "gpu_rtx_4060",
+      "type": "GPU",
+      "brand": "NVIDIA",
+      "name": "GeForce RTX 4060",
+      "price": 299.99,
+      "images": ["/images/gpu/rtx-4060.png"],
+      "description": "8GB GDDR6, DLSS 3, Ray Tracing",
+      "attrs": {
+        "lengthMm": 200,
+        "slotWidth": 2,
+        "tdpW": 115,
+        "vramGB": 8,
+        "vramType": "GDDR6",
+        "pcieConnectors": ["8-pin"],
+        "displayPorts": 3,
+        "hdmiPorts": 1
+      }
+    },
+    {
+      "id": "ram_ddr5_32gb_corsair",
+      "type": "RAM",
+      "brand": "Corsair",
+      "name": "Vengeance DDR5 32GB (2x16GB)",
+      "price": 159.99,
+      "images": ["/images/ram/corsair-ddr5-32gb.png"],
+      "description": "DDR5-5600 CL36 RGB Memory Kit",
+      "attrs": {
+        "ramType": "DDR5",
+        "capacityGB": 32,
+        "modules": 2,
+        "speed": 5600,
+        "cl": 36,
+        "rgb": true
+      }
+    },
+    {
+      "id": "ram_ddr5_16gb_gskill",
+      "type": "RAM",
+      "brand": "G.Skill",
+      "name": "Trident Z5 RGB 16GB (2x8GB)",
+      "price": 89.99,
+      "images": ["/images/ram/gskill-ddr5-16gb.png"],
+      "description": "DDR5-6000 CL36 RGB Memory Kit",
+      "attrs": {
+        "ramType": "DDR5",
+        "capacityGB": 16,
+        "modules": 2,
+        "speed": 6000,
+        "cl": 36,
+        "rgb": true
+      }
+    },
+    {
+      "id": "ram_ddr4_32gb_crucial",
+      "type": "RAM",
+      "brand": "Crucial",
+      "name": "Ballistix 32GB (2x16GB)",
+      "price": 119.99,
+      "images": ["/images/ram/crucial-ddr4-32gb.png"],
+      "description": "DDR4-3600 CL16 Memory Kit",
+      "attrs": {
+        "ramType": "DDR4",
+        "capacityGB": 32,
+        "modules": 2,
+        "speed": 3600,
+        "cl": 16,
+        "rgb": false
+      }
+    },
+    {
+      "id": "storage_nvme_1tb_samsung",
+      "type": "Storage",
+      "brand": "Samsung",
+      "name": "980 PRO 1TB NVMe SSD",
+      "price": 99.99,
+      "images": ["/images/storage/samsung-980pro-1tb.png"],
+      "description": "PCIe 4.0 NVMe M.2 SSD, 7000MB/s read",
+      "attrs": {
+        "storageType": "NVMe",
+        "capacityGB": 1000,
+        "interface": "M.2",
+        "pcieGen": 4,
+        "readSpeed": 7000,
+        "writeSpeed": 5000,
+        "formFactor": "M.2 2280"
+      }
+    },
+    {
+      "id": "storage_nvme_2tb_wd",
+      "type": "Storage",
+      "brand": "WD",
+      "name": "Black SN850X 2TB NVMe SSD",
+      "price": 179.99,
+      "images": ["/images/storage/wd-sn850x-2tb.png"],
+      "description": "PCIe 4.0 NVMe M.2 SSD, 7300MB/s read",
+      "attrs": {
+        "storageType": "NVMe",
+        "capacityGB": 2000,
+        "interface": "M.2",
+        "pcieGen": 4,
+        "readSpeed": 7300,
+        "writeSpeed": 6600,
+        "formFactor": "M.2 2280"
+      }
+    },
+    {
+      "id": "storage_sata_1tb_crucial",
+      "type": "Storage",
+      "brand": "Crucial",
+      "name": "MX500 1TB SATA SSD",
+      "price": 59.99,
+      "images": ["/images/storage/crucial-mx500-1tb.png"],
+      "description": "2.5\" SATA SSD, 560MB/s read",
+      "attrs": {
+        "storageType": "SATA",
+        "capacityGB": 1000,
+        "interface": "SATA3",
+        "readSpeed": 560,
+        "writeSpeed": 510,
+        "formFactor": "2.5 inch"
+      }
+    },
+    {
+      "id": "psu_corsair_rm850x",
+      "type": "PSU",
+      "brand": "Corsair",
+      "name": "RM850x 850W",
+      "price": 149.99,
+      "images": ["/images/psu/corsair-rm850x.png"],
+      "description": "850W 80+ Gold Fully Modular PSU",
+      "attrs": {
+        "wattage": 850,
+        "efficiency": "80+ Gold",
+        "modular": "Full",
+        "pcieConnectors": ["6+2 pin", "6+2 pin", "6+2 pin", "6+2 pin"],
+        "formFactor": "ATX",
+        "fanSize": 135
+      }
+    },
+    {
+      "id": "psu_seasonic_gx750",
+      "type": "PSU",
+      "brand": "Seasonic",
+      "name": "Focus GX-750",
+      "price": 119.99,
+      "images": ["/images/psu/seasonic-gx750.png"],
+      "description": "750W 80+ Gold Fully Modular PSU",
+      "attrs": {
+        "wattage": 750,
+        "efficiency": "80+ Gold",
+        "modular": "Full",
+        "pcieConnectors": ["6+2 pin", "6+2 pin", "6+2 pin"],
+        "formFactor": "ATX",
+        "fanSize": 120
+      }
+    },
+    {
+      "id": "psu_evga_500br",
+      "type": "PSU",
+      "brand": "EVGA",
+      "name": "BR 500W",
+      "price": 59.99,
+      "images": ["/images/psu/evga-br500.png"],
+      "description": "500W 80+ Bronze Non-Modular PSU",
+      "attrs": {
+        "wattage": 500,
+        "efficiency": "80+ Bronze",
+        "modular": "Non",
+        "pcieConnectors": ["6+2 pin", "6+2 pin"],
+        "formFactor": "ATX",
+        "fanSize": 120
+      }
+    },
+    {
+      "id": "case_fractal_meshify2",
+      "type": "Case",
+      "brand": "Fractal Design",
+      "name": "Meshify 2 Compact",
+      "price": 119.99,
+      "images": ["/images/case/fractal-meshify2.png"],
+      "description": "Mid-tower case with excellent airflow",
+      "attrs": {
+        "formFactorSupport": ["ATX", "mATX", "ITX"],
+        "gpuMaxLengthMm": 341,
+        "cpuCoolerMaxHeightMm": 169,
+        "radiatorSupport": ["360mm", "280mm", "240mm"],
+        "driveBays": {"3.5": 2, "2.5": 4},
+        "fans": {"120mm": 3, "140mm": 2}
+      }
+    },
+    {
+      "id": "case_lianli_o11d",
+      "type": "Case",
+      "brand": "Lian Li",
+      "name": "O11 Dynamic",
+      "price": 159.99,
+      "images": ["/images/case/lianli-o11d.png"],
+      "description": "Dual-chamber mid-tower case",
+      "attrs": {
+        "formFactorSupport": ["ATX", "mATX", "ITX"],
+        "gpuMaxLengthMm": 420,
+        "cpuCoolerMaxHeightMm": 155,
+        "radiatorSupport": ["360mm", "360mm", "360mm"],
+        "driveBays": {"3.5": 2, "2.5": 6},
+        "fans": {"120mm": 9}
+      }
+    },
+    {
+      "id": "case_nzxt_h510",
+      "type": "Case",
+      "brand": "NZXT",
+      "name": "H510",
+      "price": 89.99,
+      "images": ["/images/case/nzxt-h510.png"],
+      "description": "Compact mid-tower with clean aesthetics",
+      "attrs": {
+        "formFactorSupport": ["ATX", "mATX", "ITX"],
+        "gpuMaxLengthMm": 381,
+        "cpuCoolerMaxHeightMm": 165,
+        "radiatorSupport": ["280mm", "240mm"],
+        "driveBays": {"3.5": 2, "2.5": 3},
+        "fans": {"120mm": 2}
+      }
+    },
+    {
+      "id": "cooler_noctua_nhd15",
+      "type": "Cooler",
+      "brand": "Noctua",
+      "name": "NH-D15",
+      "price": 109.99,
+      "images": ["/images/cooler/noctua-nhd15.png"],
+      "description": "Premium dual-tower air cooler",
+      "attrs": {
+        "coolerType": "Air",
+        "height": 165,
+        "tdpRating": 250,
+        "socketSupport": ["AM5", "AM4", "LGA1700", "LGA1200"],
+        "fans": 2,
+        "fanSize": 140
+      }
+    },
+    {
+      "id": "cooler_arctic_lf2_360",
+      "type": "Cooler",
+      "brand": "Arctic",
+      "name": "Liquid Freezer II 360",
+      "price": 129.99,
+      "images": ["/images/cooler/arctic-lf2-360.png"],
+      "description": "360mm AIO liquid cooler",
+      "attrs": {
+        "coolerType": "AIO",
+        "radiatorSize": 360,
+        "tdpRating": 300,
+        "socketSupport": ["AM5", "AM4", "LGA1700", "LGA1200"],
+        "fans": 3,
+        "fanSize": 120
+      }
+    },
+    {
+      "id": "cooler_bequiet_purerock2",
+      "type": "Cooler",
+      "brand": "be quiet!",
+      "name": "Pure Rock 2",
+      "price": 44.99,
+      "images": ["/images/cooler/bequiet-purerock2.png"],
+      "description": "Budget-friendly tower cooler",
+      "attrs": {
+        "coolerType": "Air",
+        "height": 155,
+        "tdpRating": 150,
+        "socketSupport": ["AM5", "AM4", "LGA1700", "LGA1200"],
+        "fans": 1,
+        "fanSize": 120
+      }
+    }
+  ]
+}

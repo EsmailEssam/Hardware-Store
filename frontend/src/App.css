@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #1b8354;
+  --secondary-color: #f7fdf9;
+  --background-color: #f7fdf9;
+  --text-color: #1b8354;
+  --white: #FFFFFF;
+  --accent-color: #1b8354;
+  --font-family: 'IBM Plex Sans Arabic', sans-serif;
+  --shadow: 0 4px 20px rgba(27, 131, 84, 0.2);
+  --shadow-hover: 0 8px 30px rgba(27, 131, 84, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+.app {
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
